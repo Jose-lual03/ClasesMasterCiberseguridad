@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Cyber Incident RAG Assistant",
+  "version": "2.0",
+  "description": "Evaluador de respuesta a incidentes de ciberseguridad y ciberresiliencia mediante RAG y Ollama.",
+  "permissions": [],
+  "host_permissions": [
+    "http://localhost:11434/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
